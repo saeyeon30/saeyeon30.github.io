@@ -23,7 +23,8 @@ resources: ["profile.jpg", "IMG_6712 2.jpg"]
 
 ## Saeyeon Kim {.profile-name}
 
-Ph.D. Student, Computer Engineering
+Ph.D. Student,<br>
+Computer Engineering
 
 Texas A&M University
 
