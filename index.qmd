@@ -8,17 +8,14 @@ resources: ["profile.jpg", "IMG_6712 2.jpg"]
 ::: {.profile-layout}
 ::: {.profile}
 ```{=html}
-<div class="monogram" id="profile-photo"><span aria-hidden="true">SK</span></div>
+<link rel="stylesheet" href="styles.css?v=portrait-2">
+<div class="monogram" id="profile-photo" style="overflow:hidden; grid-template: minmax(0,1fr) / minmax(0,1fr); border-radius:50%; max-width:145px; max-height:145px;">
+  <img class="portrait" src="IMG_6712%202.jpg" alt="Saeyeon Kim" width="145" height="145" style="display:block; width:100%; height:100%; min-width:0; min-height:0; object-fit:cover; border-radius:50%;">
+</div>
 <script>
 (() => {
   const portrait = new Image();
-  portrait.alt = "Saeyeon Kim";
-  portrait.className = "portrait";
-  portrait.onload = () => document.getElementById("profile-photo").replaceChildren(portrait);
-  portrait.onerror = () => {
-    portrait.onerror = null;
-    portrait.src = "IMG_6712 2.jpg";
-  };
+  portrait.onload = () => { document.querySelector("#profile-photo img").src = portrait.src; };
   portrait.src = "profile.jpg";
 })();
 </script>
