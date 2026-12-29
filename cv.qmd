@@ -5,47 +5,30 @@ title: Curriculum vitae
 ## Education
 
 **Texas A&M University**  
-Ph.D. student, Computer Engineering (ECEN) · August 2026–present
+Ph.D. student in Computer Engineering, Aug 2026–present
 
 **Ewha Womans University**  
-M.S., Electronic and Electrical Engineering · September 2022–August 2024
-
-Thesis: *Programmable DRAM Test Platform Based on RISC-V Architecture with Run-time Nested Loop Detection.* Advisor: Ji-Hoon Kim.
-
-**Ewha Womans University**  
-B.S., Electronic and Electrical Engineering · March 2018–August 2022
+M.S. in Electronic and Electrical Engineering, 2024  
+B.S. in Electronic and Electrical Engineering, 2022
 
 ## Research experience
 
-**EWHA Digital System Architecture Lab**  
-Research Assistant and Intern · May–August 2021; September 2022–February 2025  
-Advisor: Ji-Hoon Kim
+**[Secure and Trustworthy Hardware (SETH) Lab](https://seth.engr.tamu.edu/), Texas A&M University**  
+Advisor: [Prof. Jeyavijayan “JV” Rajendran](https://engineering.tamu.edu/electrical/profiles/rajendran-jeyavijayan.html)
 
-See [Research](research.qmd) for project summaries and [Publications](publications.qmd) for published work.
+**Digital System Architecture Lab, Ewha Womans University**  
+Research Assistant and Intern · May–Aug 2021 and Sep 2022–Feb 2025  
+Advisor: Prof. Ji-Hoon Kim
 
-## Teaching experience
+[Research projects](research.qmd) · [Publications](publications.qmd)
+
+## Teaching Assistant
 
 - Computer Architecture · Teaching Assistant · Fall 2023
 - Embedded System Design and Lab · Teaching Assistant · Spring 2023
 - Basic Circuit of Laboratory · Teaching Assistant · Fall 2022
 
-## Selected honors and scholarships
+## Selected scholarships
 
-- Outstanding Ewha Scientist Scholarship · Fall 2022–Spring 2023
-- Brain Korea 21 (BK21) Scholarship Program · Fall 2022–Spring 2024
-- Academic Honors, Ewha Womans University · June 2020 and June 2021
-- Ewha Internship Program Scholarship for Engineers · Spring 2021
-
-## Technical skills
-
-**Languages and systems:** Verilog HDL, SystemVerilog, Assembly, C/C++, Python, Linux, MATLAB.
-
-**Tools and hardware:** Xilinx Vivado, FPGA, Raspberry Pi, Arduino, SPICE.
-
-## International experience
-
-Visiting Student, Frankfurt University of Applied Sciences, Germany · September 2021–February 2022.
-
-## Contact
-
-[saeyeonkim@tamu.edu](mailto:saeyeonkim@tamu.edu)
+- Outstanding Ewha Scientist Scholarship, 2022–2023
+- Brain Korea 21 (BK21) Scholarship, 2022–2024
