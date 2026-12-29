@@ -2,11 +2,23 @@
 title: Saeyeon Kim
 pagetitle: Saeyeon Kim | Computer Engineering
 title-block-banner: false
+resources: ["profile.jpg"]
 ---
 
 ::: {.profile-layout}
 ::: {.profile}
-<div class="monogram" aria-hidden="true">SK</div>
+```{=html}
+<div class="monogram" id="profile-photo"><span aria-hidden="true">SK</span></div>
+<script>
+(() => {
+  const portrait = new Image();
+  portrait.alt = "Saeyeon Kim";
+  portrait.className = "portrait";
+  portrait.onload = () => document.getElementById("profile-photo").replaceChildren(portrait);
+  portrait.src = "profile.jpg";
+})();
+</script>
+```
 
 ## Saeyeon Kim {.profile-name}
 
