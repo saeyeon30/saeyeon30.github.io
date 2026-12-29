@@ -1,0 +1,54 @@
+---
+title: Publications
+---
+
+## 2026
+
+::: {.publication}
+**An FPGA-Based Programmable ALPG Platform With Hardware Loop Profiling and a Fully Custom PHY for DRAM Fault Diagnosis**
+
+S. Y. Park, **S. Y. Kim**, J. Y. Lee, N. H. Kim, and J.-H. Kim  
+*IEEE Access*, vol. 14, pp. 113404–113416, 2026.
+
+[DOI](https://doi.org/10.1109/ACCESS.2026.3716016)
+:::
+
+## 2025
+
+::: {.publication}
+**RISC-V Integrated Nested Loop Analyzer for Runtime DRAM Test Pattern Generation**
+
+**S. Y. Kim**, S. Y. Park, N. H. Kim, J. Y. Lee, and J.-H. Kim  
+*IEEE Embedded System Letters*, 2025. Also presented at ESWEEK / CODES+ISSS, 2025.
+
+[DOI](https://doi.org/10.1109/LES.2025.3600611)
+:::
+
+::: {.publication}
+**Optimized Memory System Architecture for VESA VDC-M Decoder with Multi-Slice Support**
+
+H. Yang, S. H. Kim, **S. Y. Kim**, J. Y. Lee, H. J. Roh, and J.-H. Kim  
+*IEEE International Symposium on Circuits and Systems (ISCAS)*, 2025.
+
+[DOI](https://doi.org/10.1109/ISCAS56072.2025.11044266)
+:::
+
+## 2024
+
+::: {.publication}
+**Optimized Transform Entropy Decoding Architecture for VDC-M**
+
+**S. Y. Kim**, S. H. Kim, H. Yang, H. J. Roh, J. Y. Lee, and J.-H. Kim  
+*International Conference on Electronics, Information, and Communication (ICEIC)*, 2024.
+
+[DOI](https://doi.org/10.1109/ICEIC61013.2024.10457243)
+:::
+
+## 2021
+
+::: {.publication}
+**Analysis of Hardware Complexity between IEEE 754 Floating Point Unit and Posit Processing Unit**
+
+H. N. Kim, **S. Y. Kim**, J. W. Jung, and J.-H. Kim  
+*Summer Annual Conference of the Institute of Electronics and Information Engineers (IEIE)*, pp. 637–640, 2021.
+:::
