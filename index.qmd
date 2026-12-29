@@ -36,7 +36,7 @@ Texas A&M University
 ::: {.biography}
 ## About me
 
-I am a Ph.D. student in Computer Engineering at Texas A&M University. My research interests include computer architecture, hardware security and verification, and domain-specific accelerators.
+I am a Ph.D. student in Computer Engineering at Texas A&M University. I work in the [Secure and Trustworthy Hardware (SETH) Lab](https://seth.engr.tamu.edu/), where I am advised by [Prof. Jeyavijayan “JV” Rajendran](https://engineering.tamu.edu/electrical/profiles/rajendran-jeyavijayan.html). My research interests include computer architecture, hardware security and verification, and domain-specific accelerators.
 
 I received my M.S. and B.S. in Electronic and Electrical Engineering from Ewha Womans University. During my master's studies, I worked with Prof. Ji-Hoon Kim on a programmable DRAM test platform based on RISC-V architecture with runtime nested-loop detection.
 
