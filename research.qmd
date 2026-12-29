@@ -1,0 +1,28 @@
+---
+title: Research
+---
+
+My research interests span computer architecture, hardware security and verification, and domain-specific accelerators. The projects below summarize my previous research at the EWHA Digital System Architecture Lab.
+
+## Programmable DRAM testing
+
+RISC-V-based programmable test platforms and algorithmic pattern generators (ALPGs) for DRAM testing. My master's thesis investigated runtime nested-loop detection for a programmable DRAM test platform.
+
+**Project:** Programmable ALPG soft IP supporting various DRAM test patterns, with SK Hynix.
+
+[Related publication](https://doi.org/10.1109/LES.2025.3600611)
+
+## Secure RISC-V architecture
+
+Research experience in RISC-V-based secure CPU architecture for detecting and recovering from embedded-system malware, as part of the ETRI Secure SoC Platform project.
+
+## Display compression hardware
+
+Research experience in VDC-M 1.2 decoder IP development with DB Global Chip, including publications on transform entropy decoding and memory system architecture with multi-slice support.
+
+[Transform entropy decoding](https://doi.org/10.1109/ICEIC61013.2024.10457243) · [Memory system architecture](https://doi.org/10.1109/ISCAS56072.2025.11044266)
+
+## Additional experience
+
+- Intelligent mobile processor based on a deep-learning micro core, ETRI.
+- Face-recognition door lock using DNN and Raspberry Pi, undergraduate capstone project, Spring 2022.
