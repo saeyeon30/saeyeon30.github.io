@@ -27,7 +27,7 @@ format:
     theme: cosmo
     include-in-header:
       text: |
-        <link rel="stylesheet" href="styles.css?v=f53e3b5">
+        <link rel="stylesheet" href="styles.css?v=04205af-26">
     toc: false
     lang: en
     anchor-sections: true
