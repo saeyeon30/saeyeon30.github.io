@@ -1,54 +1,40 @@
 ---
-title: Saeyeon Kim
-pagetitle: Saeyeon Kim | Computer Engineering
-title-block-banner: false
-resources: ["profile.jpg", "IMG_6712 2.jpg"]
+title: About
+resources: ["IMG_6712 2.jpg"]
 ---
 
-::: {.profile-layout}
-::: {.profile}
+:::: {.intro}
+::: {.bio}
 ```{=html}
-<link rel="stylesheet" href="styles.css?v=portrait-2">
-<div class="monogram" id="profile-photo" style="overflow:hidden; grid-template: minmax(0,1fr) / minmax(0,1fr); border-radius:50%; max-width:145px; max-height:145px;">
-  <img class="portrait" src="IMG_6712%202.jpg" alt="Saeyeon Kim" width="145" height="145" style="display:block; width:100%; height:100%; min-width:0; min-height:0; object-fit:cover; border-radius:50%;">
-</div>
-<script>
-(() => {
-  const portrait = new Image();
-  portrait.onload = () => { document.querySelector("#profile-photo img").src = portrait.src; };
-  portrait.src = "profile.jpg";
-})();
-</script>
+<img src="IMG_6712%202.jpg" alt="Saeyeon Kim" width="360" height="450">
+<div class="role">Ph.D. Student,<br>Computer Engineering</div>
+<dl>
+<dt>Name</dt><dd>Saeyeon Kim</dd>
+<dt>At</dt><dd>Texas A&amp;M University · SETH Lab</dd>
+<dt>Since</dt><dd>August 2026</dd>
+<dt>Before</dt><dd>Ewha Womans University</dd>
+<dt>Email</dt><dd><a href="mailto:saeyeonkim@tamu.edu">saeyeonkim@tamu.edu</a></dd>
+</dl>
 ```
-
-## Saeyeon Kim {.profile-name}
-
-Ph.D. Student,<br>
-Computer Engineering
-
-Texas A&M University
-
-[saeyeonkim@tamu.edu](mailto:saeyeonkim@tamu.edu)
-
-[Curriculum vitae](cv.qmd)
 :::
 
-::: {.biography}
-## About me
+::: {.story}
 
-I am a Ph.D. student in Computer Engineering at Texas A&M University. I work in the [Secure and Trustworthy Hardware (SETH) Lab](https://seth.engr.tamu.edu/), where I am advised by [Prof. Jeyavijayan “JV” Rajendran](https://engineering.tamu.edu/electrical/profiles/rajendran-jeyavijayan.html). My research interests include computer architecture, hardware security and verification, and domain-specific accelerators.
 
-I received my M.S. and B.S. in Electronic and Electrical Engineering from Ewha Womans University. During my master's studies, I worked with Prof. Ji-Hoon Kim on a programmable DRAM test platform based on RISC-V architecture with runtime nested-loop detection.
+I am a Ph.D. student in Computer Engineering at Texas A&M University. I work in the Secure and Trustworthy Hardware (SETH) Lab, where I am advised by Prof. Jeyavijayan “JV” Rajendran.
 
-My previous research experience includes programmable DRAM test pattern generation, RISC-V-based secure CPU architecture, and hardware architectures for VDC-M display compression.
+My research interests include computer architecture, hardware security and verification, and domain-specific accelerators.
 
-## Research interests
+I received my M.S. and B.S. in Electronic and Electrical Engineering from Ewha Womans University. For my master’s thesis, I worked with Prof. Ji-Hoon Kim on a RISC-V platform that detects nested loops at runtime to generate DRAM test patterns.
 
-- Computer architecture
-- Hardware security and verification
-- Domain-specific accelerators
+I’ve also worked on secure RISC-V processors and hardware for VDC-M display compression.
+
+[More about my research →](research.qmd)
+:::
+::::
 
 ## Selected publications
+
 
 ::: {.publication}
 **RISC-V Integrated Nested Loop Analyzer for Runtime DRAM Test Pattern Generation**
@@ -68,6 +54,4 @@ S. Y. Park, **S. Y. Kim**, J. Y. Lee, N. H. Kim, and J.-H. Kim
 [DOI](https://doi.org/10.1109/ACCESS.2026.3716016)
 :::
 
-[View all publications](publications.qmd)
-:::
-:::
+[View all publications →](publications.qmd)
