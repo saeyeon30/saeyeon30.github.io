@@ -99,6 +99,6 @@ main .publication p:nth-child(2) strong {color:#500000}
   border-top: var(--rule);
   padding-top: 30px;
 }
-#selected-publications > h2 { margin:0 0 26px; padding:0 }
+#selected-publications > h2 { font-size:26px; margin:0 0 26px; padding:0 }
 #selected-publications > p:last-child { margin:26px 0 0; font:16px/1.5 Arial,sans-serif }
 #selected-publications .publication a::after { content:" ↗" }
