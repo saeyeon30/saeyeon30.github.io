@@ -53,3 +53,12 @@ H. Yang, S. H. Kim, **S. Y. Kim**, J. Y. Lee, H. J. Roh, and J.-H. Kim
 H. N. Kim, **S. Y. Kim**, J. W. Jung, and J.-H. Kim  
 *Summer Annual Conference of the Institute of Electronics and Information Engineers (IEIE)*, pp. 637–640, 2021.
 :::
+
+## Patents
+
+::: {.publication}
+**Method to optimize real-time data integrity verification using distributed cyclic redundancy checks (CRC) and the AXI transaction ID feature of DMA controllers**
+
+J.-H. Kim, **S. Y. Kim**, and S. H. Kim\
+KR 10-0193327, 2024 · *Patent application pending*
+:::
