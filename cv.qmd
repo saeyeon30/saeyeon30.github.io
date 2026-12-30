@@ -1,5 +1,6 @@
 ---
 title: Curriculum vitae
+body-classes: interior cv
 ---
 
 ## Education
@@ -24,11 +25,11 @@ Advisor: Prof. Ji-Hoon Kim
 
 ## Teaching Assistant
 
-- Computer Architecture · Teaching Assistant · Fall 2023
-- Embedded System Design and Lab · Teaching Assistant · Spring 2023
-- Basic Circuit of Laboratory · Teaching Assistant · Fall 2022
+- Computer Architecture [Fall 2023]{.date}
+- Embedded System Design and Lab [Spring 2023]{.date}
+- Basic Circuit of Laboratory [Fall 2022]{.date}
 
 ## Selected scholarships
 
-- Outstanding Ewha Scientist Scholarship, 2022–2023
-- Brain Korea 21 (BK21) Scholarship, 2022–2024
+- Outstanding Ewha Scientist Scholarship [2022–2023]{.date}
+- Brain Korea 21 (BK21) Scholarship [2022–2024]{.date}
