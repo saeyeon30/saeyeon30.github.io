@@ -1,5 +1,6 @@
 ---
 title: Publications
+body-classes: interior publications
 ---
 
 ## 2026
@@ -10,7 +11,7 @@ title: Publications
 S. Y. Park, **S. Y. Kim**, J. Y. Lee, N. H. Kim, and J.-H. Kim  
 *IEEE Access*, vol. 14, pp. 113404–113416, 2026.
 
-[DOI](https://doi.org/10.1109/ACCESS.2026.3716016)
+[DOI ↗](https://doi.org/10.1109/ACCESS.2026.3716016)
 :::
 
 ## 2025
@@ -21,7 +22,7 @@ S. Y. Park, **S. Y. Kim**, J. Y. Lee, N. H. Kim, and J.-H. Kim
 **S. Y. Kim**, S. Y. Park, N. H. Kim, J. Y. Lee, and J.-H. Kim  
 *IEEE Embedded System Letters*, 2025. Also presented at ESWEEK / CODES+ISSS, 2025.
 
-[DOI](https://doi.org/10.1109/LES.2025.3600611)
+[DOI ↗](https://doi.org/10.1109/LES.2025.3600611)
 :::
 
 ::: {.publication}
@@ -30,7 +31,7 @@ S. Y. Park, **S. Y. Kim**, J. Y. Lee, N. H. Kim, and J.-H. Kim
 H. Yang, S. H. Kim, **S. Y. Kim**, J. Y. Lee, H. J. Roh, and J.-H. Kim  
 *IEEE International Symposium on Circuits and Systems (ISCAS)*, 2025.
 
-[DOI](https://doi.org/10.1109/ISCAS56072.2025.11044266)
+[DOI ↗](https://doi.org/10.1109/ISCAS56072.2025.11044266)
 :::
 
 ## 2024
@@ -41,7 +42,7 @@ H. Yang, S. H. Kim, **S. Y. Kim**, J. Y. Lee, H. J. Roh, and J.-H. Kim
 **S. Y. Kim**, S. H. Kim, H. Yang, H. J. Roh, J. Y. Lee, and J.-H. Kim  
 *International Conference on Electronics, Information, and Communication (ICEIC)*, 2024.
 
-[DOI](https://doi.org/10.1109/ICEIC61013.2024.10457243)
+[DOI ↗](https://doi.org/10.1109/ICEIC61013.2024.10457243)
 :::
 
 ## 2021
