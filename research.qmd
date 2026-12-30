@@ -11,7 +11,7 @@ For my master’s thesis, I investigated how a RISC-V platform can detect nested
 
 With SK Hynix, I worked on a programmable algorithmic pattern generator (ALPG) that supports multiple DRAM test patterns.
 
-[Related publication](https://doi.org/10.1109/LES.2025.3600611)
+[RISC-V loop analyzer (IEEE ESL, 2025)](https://doi.org/10.1109/LES.2025.3600611 "RISC-V Integrated Nested Loop Analyzer for Runtime DRAM Test Pattern Generation") · [FPGA-based ALPG (IEEE Access, 2026)](https://doi.org/10.1109/ACCESS.2026.3716016 "An FPGA-Based Programmable ALPG Platform With Hardware Loop Profiling and a Fully Custom PHY for DRAM Fault Diagnosis")
 
 ## Secure RISC‑V architecture
 
