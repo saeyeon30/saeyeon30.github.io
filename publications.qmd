@@ -20,7 +20,7 @@ S. Y. Park, **S. Y. Kim**, J. Y. Lee, N. H. Kim, and J.-H. Kim
 **RISC-V Integrated Nested Loop Analyzer for Runtime DRAM Test Pattern Generation**
 
 **S. Y. Kim**, S. Y. Park, N. H. Kim, J. Y. Lee, and J.-H. Kim  
-*IEEE Embedded System Letters*, 2025. Also presented at ESWEEK / CODES+ISSS, 2025.
+*IEEE Embedded System Letters*, 2025. [Also presented at ESWEEK / CODES+ISSS, 2025.]{.presentation-note style="color: var(--aggie-maroon);"}
 
 [DOI ↗](https://doi.org/10.1109/LES.2025.3600611)
 :::
