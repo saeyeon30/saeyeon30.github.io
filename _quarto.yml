@@ -1,6 +1,7 @@
 project:
   type: website
   output-dir: docs
+  resources: [styles.css]
   render:
     - index.qmd
     - research.qmd
@@ -24,7 +25,9 @@ website:
 format:
   html:
     theme: cosmo
-    css: styles.css
+    include-in-header:
+      text: |
+        <link rel="stylesheet" href="styles.css?v=f53e3b5">
     toc: false
     lang: en
     anchor-sections: true
