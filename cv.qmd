@@ -13,8 +13,8 @@ B.S. in Electronic and Electrical Engineering, 2022
 
 ## Research experience
 
-**[Secure and Trustworthy Hardware (SETH) Lab](https://seth.engr.tamu.edu/), Texas A&M University**  
-Advisor: [Prof. Jeyavijayan “JV” Rajendran](https://engineering.tamu.edu/electrical/profiles/rajendran-jeyavijayan.html)
+**Secure and Trustworthy Hardware (SETH) Lab, Texas A&M University**  
+Advisor: Prof. Jeyavijayan “JV” Rajendran
 
 **Digital System Architecture Lab, Ewha Womans University**  
 Research Assistant and Intern · May–Aug 2021 and Sep 2022–Feb 2025  
