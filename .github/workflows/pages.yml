@@ -20,6 +20,18 @@ jobs:
         with:
           version: '1.11.9'
       - run: quarto render
+      - name: Version internal links and styles for each deployment
+        run: |
+          python3 - <<'PYTHON'
+          import os, re
+          from pathlib import Path
+          version = os.environ["GITHUB_SHA"][:12]
+          for page in Path("docs").glob("*.html"):
+              html = page.read_text()
+              html = re.sub(r'href="((?:\./)?[\w-]+\.html|styles\.css)(?:\?v=[\w-]+)?(?=[#"])',
+                            lambda m: f'href="{m[1]}?v={version}', html)
+              page.write_text(html)
+          PYTHON
       - uses: actions/upload-pages-artifact@v4
         with:
           path: docs
